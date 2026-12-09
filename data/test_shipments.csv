@@ -1,0 +1,2 @@
+shipment_id,container_number,origin,destination,cargo_description,cargo_weight_tonnes,priority,shipment_status,expected_delivery,truck_id,driver_id
+SHP-DEMO-101,ECFT-DEMO-101,Vizag Port,Guntur,Test Cargo,12,Normal,Pending,2026-12-12,,
